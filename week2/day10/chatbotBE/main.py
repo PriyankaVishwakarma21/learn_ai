@@ -133,9 +133,9 @@ cached_resume: Resume | None = None
 def get_parsed_resume() -> Resume:
     global cached_resume
     if cached_resume is None:
-        resume_path = Path(__file__).parent / "resume.pdf"
+        resume_path = Path(__file__).parent / "Priyanka_FullStack_4YOE_10Day 23-11-26 (2).pdf"
         if not resume_path.exists():
-            resume_path = Path("resume.pdf")
+            resume_path = Path("Priyanka_FullStack_4YOE_10Day 23-11-26 (2).pdf")
         resume_text = read_pdf(resume_path)
         cached_resume = parse_resume(resume_text)
     return cached_resume
