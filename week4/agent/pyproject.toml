@@ -1,0 +1,22 @@
+[project]
+name = "agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Priyanka Vishwakarma21", email = "vishwakarmapriyanka84@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "grok>=6.2",
+    "groq>=1.7.0",
+    "python-dotenv>=1.2.4",
+    "tavily>=1.1.0",
+]
+
+[project.scripts]
+agent = "agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
